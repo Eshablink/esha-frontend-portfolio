@@ -1,5 +1,9 @@
 # Dabbara Esha · Data analytics and AI
 
+[Open portfolio](https://eshablink.github.io/PAIRADOX/portfolio/) · [Explore Truecaller](https://eshablink.github.io/PAIRADOX/portfolio/analytics.html#truecaller) · [Explore Spotify](https://eshablink.github.io/PAIRADOX/portfolio/analytics.html#spotify)
+
+The interactive previews run in your browser with sample data. No account or installation is required.
+
 B.Tech in Computer Science and Engineering, Mohan Babu University, 2026. I work with Python, SQL and Power BI to analyze data and build AI applications.
 
 [LinkedIn](https://www.linkedin.com/in/esha-dabbara-708177255/) · [GitHub](https://github.com/Eshablink)
