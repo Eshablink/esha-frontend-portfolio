@@ -388,6 +388,8 @@
         padding: 1.25rem;
       }
     }
+    section[id] { scroll-margin-top: 8rem; }
+    .project-card { overflow-wrap: anywhere; }
   </style>
 </head>
 <body>
@@ -409,19 +411,18 @@
       <div class="container">
         <div class="hero-panel">
           <div>
-            <span class="eyebrow">Aspiring Software Engineer</span>
+            <span class="eyebrow">Data analytics &amp; AI engineering</span>
             <h1>Dabbara Esha</h1>
             <p class="hero-tagline" id="typingText" aria-live="polite"></p>
             <p class="hero-description">
-              I am a computer science engineering student passionate about building dependable software, extracting insights from data, and applying machine learning to practical problems.
+              I build dashboards, evaluate forecasting models and develop tools that help people trace answers back to their sources.
             </p>
             <a class="hero-button" href="#projects" id="viewWorkButton">View My Work</a>
           </div>
 
           <div class="hero-highlights">
             <article class="highlight-card">
-              <strong>4+</strong>
-              <span>Academic and practice projects across software systems, analytics, and AI.</span>
+              <strong>ICECMSN 2025</strong><span>Co-author and presenter of a paper on stock market forecasting.</span>
             </article>
             <article class="highlight-card">
               <strong>3 Focus Areas</strong>
@@ -441,7 +442,7 @@
         <div class="section-header">
           <h2>About Me</h2>
           <p>
-            I am Dabbara Esha, a CS engineering student who enjoys turning ideas into polished digital experiences. My interests span software development, data analysis, and machine learning-driven problem solving.
+            I graduated from Mohan Babu University in 2026 with a B.Tech in Computer Science and Engineering. My work spans customer review analysis, financial forecasting and document search.
           </p>
         </div>
         <div class="about-grid">
@@ -521,47 +522,40 @@
         </div>
         <div class="projects-grid">
           <article class="project-card">
-            <h3>Student Record System</h3>
-            <p>A structured application for managing student details, grades, and academic records with a focus on organized data handling.</p>
-            <div class="tag-list">
-              <span class="stack-tag">Java</span>
-              <span class="stack-tag">OOP</span>
-              <span class="stack-tag">SQL</span>
-            </div>
-            <a class="project-link" href="#" aria-label="GitHub link placeholder for Student Record System">GitHub ↗</a>
+            <h3>Truecaller &amp; Spotify analytics</h3>
+            <p>Explore how ratings vary with mentions of spam in 1,000 app reviews, or compare popularity across 73 tracks in a music sample.</p>
+            <div class="tag-list"><span class="stack-tag">Power BI</span> <span class="stack-tag">Streamlit</span> <span class="stack-tag">Python</span></div>
+            <div><a class="project-link" aria-label="View reports and code for Truecaller and Spotify analytics" href="https://github.com/Eshablink/PowerBI--Dashboard-Analytics-Projects">View reports and code ↗</a></div>
           </article>
-
           <article class="project-card">
-            <h3>Banking System</h3>
-            <p>A console-based banking workflow that models account operations, transactions, and secure process logic using object-oriented design.</p>
-            <div class="tag-list">
-              <span class="stack-tag">Java</span>
-              <span class="stack-tag">OOP</span>
-              <span class="stack-tag">SDLC</span>
-            </div>
-            <a class="project-link" href="#" aria-label="GitHub link placeholder for Banking System">GitHub ↗</a>
+            <h3>Stock market forecasting</h3>
+            <p>I co-authored “Stock Market Prediction using Transductive LSTM and Off-Policy PPO-Enhanced Sentiment Analysis” and presented the work at ICECMSN 2025.</p>
+            <div class="tag-list"><span class="stack-tag">PyTorch</span> <span class="stack-tag">Time series</span> <span class="stack-tag">NLP</span></div>
+            <div><a class="project-link" aria-label="Read the IEEE paper for Stock market forecasting" href="https://doi.org/10.1109/ICECMSN68058.2025.11382969">Read the IEEE paper ↗</a></div>
           </article>
-
           <article class="project-card">
-            <h3>Sentiment Classifier</h3>
-            <p>A machine learning project that classifies text sentiment to identify positive, neutral, or negative opinions from user-generated content.</p>
-            <div class="tag-list">
-              <span class="stack-tag">Python</span>
-              <span class="stack-tag">Machine Learning</span>
-              <span class="stack-tag">NLP</span>
-            </div>
-            <a class="project-link" href="#" aria-label="GitHub link placeholder for Sentiment Classifier">GitHub ↗</a>
+            <h3>PAIRADOX</h3>
+            <p>Explore six synthetic profiles, review the evidence behind each profile and compare five match rankings. The demo uses rules and conversation templates.</p>
+            <div class="tag-list"><span class="stack-tag">JavaScript</span> <span class="stack-tag">Scoring</span> <span class="stack-tag">Testing</span></div>
+            <div><a class="project-link" href="https://eshablink.github.io/PAIRADOX/">Try the demo ↗</a> · <a class="project-link" aria-label="Source code for PAIRADOX" href="https://github.com/Eshablink/PAIRADOX">Source code ↗</a></div>
           </article>
-
           <article class="project-card">
-            <h3>AQI Analysis</h3>
-            <p>An analytics-focused project exploring air quality trends and visualizing environmental patterns to support data-driven observations.</p>
-            <div class="tag-list">
-              <span class="stack-tag">Python</span>
-              <span class="stack-tag">Power BI</span>
-              <span class="stack-tag">Tableau</span>
-            </div>
-            <a class="project-link" href="#" aria-label="GitHub link placeholder for AQI Analysis">GitHub ↗</a>
+            <h3>AgentForge</h3>
+            <p>Ask questions about uploaded documents and inspect the supporting sources. The hosted workspace requires an account.</p>
+            <div class="tag-list"><span class="stack-tag">FastAPI</span> <span class="stack-tag">React</span> <span class="stack-tag">pgvector</span></div>
+            <div><a class="project-link" href="https://agentforge-web-3rn1.onrender.com">Open sign-in ↗</a> · <a class="project-link" aria-label="Source code for AgentForge" href="https://github.com/Eshablink/agentforge">Source code ↗</a></div>
+          </article>
+          <article class="project-card">
+            <h3>ApexOperator</h3>
+            <p>Trace an invoice from document intake through a policy check and human approval. The demo guide explains how to run the workflow locally.</p>
+            <div class="tag-list"><span class="stack-tag">Python</span> <span class="stack-tag">FastAPI</span> <span class="stack-tag">Playwright</span></div>
+            <div><a class="project-link" href="https://github.com/Eshablink/ApexOperator/blob/main/docs/DEMO.md">Demo guide ↗</a> · <a class="project-link" aria-label="Source code for ApexOperator" href="https://github.com/Eshablink/ApexOperator">Source code ↗</a></div>
+          </article>
+          <article class="project-card">
+            <h3>AutoWorker</h3>
+            <p>Follow a task through the API, worker and approval queue. Run the operations console locally with Docker Compose.</p>
+            <div class="tag-list"><span class="stack-tag">Python</span> <span class="stack-tag">Docker</span> <span class="stack-tag">PostgreSQL</span></div>
+            <div><a class="project-link" aria-label="View setup and code for AutoWorker" href="https://github.com/Eshablink/AutoWorker">View setup and code ↗</a></div>
           </article>
         </div>
       </div>
@@ -578,14 +572,13 @@
         <div class="contact-grid">
           <article class="content-card contact-card">
             <h3>Let&apos;s connect</h3>
-            <p>Email: dabbaraesha@example.com</p>
-            <p>LinkedIn: linkedin.com/in/dabbara-esha</p>
-            <p>GitHub: github.com/dabbaraesha</p>
+            <p><a class="project-link" href="https://www.linkedin.com/in/esha-dabbara-708177255/">LinkedIn ↗</a></p>
+            <p><a class="project-link" href="https://github.com/Eshablink">GitHub ↗</a></p>
           </article>
           <article class="content-card contact-card">
             <h3>Available for</h3>
-            <p>Software development internships, analytics projects, and collaborative student initiatives.</p>
-            <a class="contact-button" href="mailto:dabbaraesha@example.com">Say Hello</a>
+            <p>Entry-level roles and internships in data analytics, AI and software engineering.</p>
+            <a class="contact-button" href="https://www.linkedin.com/in/esha-dabbara-708177255/">Connect on LinkedIn</a>
           </article>
         </div>
       </div>
@@ -594,7 +587,7 @@
 
   <footer>
     <div class="container">
-      <p>© 2026 Dabbara Esha. Designed as a clean single-page portfolio.</p>
+      <p>© 2026 Dabbara Esha. </p>
     </div>
   </footer>
 
@@ -603,7 +596,7 @@
     const body = document.body;
     const typingText = document.getElementById('typingText');
     const storedTheme = localStorage.getItem('portfolio-theme');
-    const tagline = 'CS Engineering Student | Java & Python Developer';
+    const tagline = 'B.Tech CSE 2026 | Python, SQL & Power BI';
     const navAnchors = document.querySelectorAll('a[href^="#"]');
 
     if (storedTheme === 'dark') {
